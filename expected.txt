@@ -1,0 +1,3 @@
+renamed A
+removed B
+added C
